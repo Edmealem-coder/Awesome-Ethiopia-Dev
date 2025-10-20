@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HTML Tutorial</title>
+    <style type="text/css">
+        h1 {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 10px; /* Added some padding for better looks */
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Ensures borders are neat */
+        }
+        th {
+            text-align: center;
+            background-color: blue;
+            color: white; /* Added to make header text readable */
+        }
+        th, td {
+            border: 1px solid black; /* Added the border style to make it visible */
+            padding: 8px; /* Added padding for cell content */
+        }
+        /* This rule makes odd-numbered table rows have a grey background */
+        table tr:nth-child(odd) {
+            background-color: gray; /* Using a lighter grey for better readability */
+        }
+        /* This new class is used to center the image */
+        .image-container {
+            text-align: center; /* Horizontally centers the content (the image) */
+            margin-top: 20px; /* Adds some space above the image */
+        }
+    </style>
+</head>
+<body>
+    <h1>Animated images are represented in a GIF file when we save them on our desktop device.</h1>
+    <table>
+        <!-- The first row is a header, so it won't be affected by the alternating row color -->
+        <tr style="background-color: blue;">
+            <th>Name</th>
+            <th>College</th>
+            <th>Entry</th>
+            <th>Department</th>
+        </tr>
+        <tr>
+            <td>Edmealem</td>
+            <td>Hawassa university</td>
+            <td>2016</td>
+            <td>IS</td>
+        </tr>
+        <tr>
+            <td>Tesfa</td>
+            <td>Adama</td>
+            <td>2017</td>
+            <td>Software</td>
+        </tr>
+        <tr>
+            <td>Girma</td>
+            <td>ASTU</td>
+            <td>2016</td>
+            <td>Electrical</td>
+        </tr>
+        <tr>
+            <td>Yeabtsega</td>
+            <td>Bahirdar</td>
+            <td>2018</td>
+            <td>IT</td>
+        </tr>
+        <tr>
+            <td>Dagim</td>
+            <td>Mekelle</td>
+            <td>2018</td>
+            <td>CS</td>
+        </tr>
+        <tr>
+            <td>Tesfish</td>
+            <td>Debremarkos</td>
+            <td>2016</td>
+            <td>Electrical</td>
+        </tr>
+        <tr>
+            <td>Abrham</td>
+            <td>Bahirdar</td>
+            <td>2016</td>
+            <td>Software</td>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>Russia</td>
+            <td>2023</td>
+            <td>Cyber Security</td>
+        </tr>
+    </table>
+
+    <!-- A div container to center the image -->
+    <div class="image-container">
+        <!-- Removed inline style and added an 'alt' attribute for accessibility -->
+        <a href="https://t.me/tikvahethiopia"><img src="war.jpg" alt="War image"></a>
+    </div>
+
+</body>
+</html>
